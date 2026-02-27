@@ -4,7 +4,7 @@ import {
   Product,
   Promotion,
   ShippingZone,
-} from "./types";
+} from "../types";
 
 const TAX_RATE = 0.2;
 const SHIPPING_FREE_THRESHOLD = 50;

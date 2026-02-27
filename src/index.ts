@@ -1,2 +1,2 @@
-import { run } from "../legacy/orderReportLegacy";
-run();
+import { main } from "./app/main";
+main();

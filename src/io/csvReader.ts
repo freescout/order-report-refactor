@@ -72,7 +72,7 @@ export function parsePromotions(filePath: string): Record<string, Promotion> {
       const p = lines[i].split(",");
       promotions[p[0]] = {
         code: p[0],
-        type: p[1], // PERCENTAGE ou FIXED
+        type: p[1],
         value: p[2],
         active: p[3] !== "false",
       };
