@@ -38,3 +38,11 @@ export interface Promotion {
   value: string;
   active: boolean;
 }
+
+export interface CustomerSummary {
+  subtotal: number;
+  items: Order[];
+  weight: number;
+  promoDiscount: number;
+  morningBonus: number;
+}
