@@ -1,10 +1,5 @@
 import * as fs from "fs";
-
-type Customer = any;
-type Order = any;
-type Product = any;
-type ShippingZone = any;
-type Promotion = any;
+import { Customer, Order, Product, Promotion, ShippingZone } from "../types";
 
 function readCsvLines(filePath: string): string[] {
   const data = fs.readFileSync(filePath, "utf-8");
